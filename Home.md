@@ -1,4 +1,5 @@
 Welcome to the culture wiki!
 
-We Create Confidence
+We Create Confidence  
+
 What We Stand For
